@@ -20,15 +20,11 @@ OUT = ROOT / "output_q2"
 FIG = OUT / "figures"
 EQ = OUT / "equations"
 DOCX_PATH = ROOT / "问题二.docx"
-YEARS = list(range(2024, 2031))
 
 NAVY = "173F5F"
 BLUE = "20639B"
 TEAL = "3CAEA3"
-GOLD = "F6D55C"
-RED = "D94F4F"
 LIGHT = "EAF1F8"
-MID = "D3DFEA"
 WHITE = "FFFFFF"
 TEXT = "263238"
 
